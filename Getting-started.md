@@ -129,6 +129,8 @@ There is no need to specify the Stripe webhook API endpoint here because the app
 
 It is important that these environment variables are not exposed in your GitHub repos or delivered to a users browsers. These are backend API endpoints and so these environment variables should be configured on your deployment environments console for production.
 
+**Once you have deployed these Bowhead API endpoints and provided the required configuration details when intialising Bowhead in your application you no longer need to worry about them. These endpoints are only used by Bowhead and do not require any interaction from you going forward**
+
 ## Configuring application name and production URL
 
 ## Configuring Bowhead Stripe APIs
